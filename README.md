@@ -3,14 +3,14 @@
 
 <!-- Animated typing effect or cool header image -->
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=30&pause=1000&color=00FF00&center=true&vCenter=true&width=600&lines=Turning+Curiosity+into+Code;AI+%2F+ML+Enthusiast;Data+Science+Learner;MERN+Learner;Building+Intelligent+Systems" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=30&pause=1000&color=00FF00&center=true&vCenter=true&width=600&lines=Turning+Curiosity+into+Code;AI+%2F+ML+Enthusiast;Data+Science+Learner;Building+Intelligent+Systems" alt="Typing SVG" />
 </p>
 
 <!-- Brief intro with emojis -->
 <p align="center">
-  <strong>AI/ML | Data Science | Computer Vision | MERN Stack</strong> <br>
+  <strong>AI/ML | Data Science</strong> <br>
   Passionate about turning data into insights & building cool stuff with code.<br>
-  Currently exploring LLMs, CV, GenAI and scalable web apps.
+  Currently exploring GenAI and agents.
 </p>
 
 
